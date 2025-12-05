@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1086916089002",
+    "project_id": "summarizer-1ad07",
+    "storage_bucket": "summarizer-1ad07.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1086916089002:android:45911d40404e9168a42cd3",
+        "android_client_info": {
+          "package_name": "com.example.summerizer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCVFnsXFHCn3_hAje9vn53UUApuPoF0ocY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
